@@ -12,7 +12,7 @@ nota = 8
 situacao = "Aprovado com Louvor" if nota>=9 else "Aprovado" if nota>=7 else "Reprovado"
 print(situacao)
 
-if True
+if True:
     print("Imprima algo")
     print("teste")
 #TESTE COM VALORES BOOLEANOS

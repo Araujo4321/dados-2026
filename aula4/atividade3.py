@@ -1,4 +1,4 @@
-nome = "Maria"
+nome = "Maria" 
 frutas = [ "maca", "laranja" , "manga"]
 
 if "a" in nome:
